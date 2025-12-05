@@ -1,0 +1,2 @@
+# Treduri
+numa pentru sclavi
